@@ -349,7 +349,7 @@ function ProductDetails() {
 
                 <div className="my-7 h-px bg-[#e5ddd2]" />
 
-                <p className="text-sm leading-8 text-[#75695d]">
+                <p className="break-words [overflow-wrap:anywhere] text-sm leading-8 text-[#75695d]">
                   {product.description ||
                     "Discover this beautiful addition to our curated collection."}
                 </p>
