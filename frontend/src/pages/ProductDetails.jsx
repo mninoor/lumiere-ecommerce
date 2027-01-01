@@ -249,10 +249,10 @@ function ProductDetails() {
           <>
 
             {/* PRODUCT DETAILS */}
-            <div className="mx-auto grid max-w-6xl items-start gap-10 md:grid-cols-2 lg:gap-16">
+           <div className="mx-auto grid w-full min-w-0 max-w-6xl grid-cols-1 items-start gap-10 md:grid-cols-2 lg:gap-16">
 
               {/* PRODUCT GALLERY */}
-              <div className="w-full">
+              <div className="w-full min-w-0">
 
                 <div className="relative flex aspect-square items-center justify-center overflow-hidden bg-[#eee7dd]">
 
@@ -319,7 +319,7 @@ function ProductDetails() {
               </div>
 
               {/* PRODUCT INFORMATION */}
-              <div className="flex flex-col justify-center">
+             <div className="flex w-full min-w-0 flex-col justify-center">
 
                 <p className="text-xs tracking-[4px] text-[#9b8062]">
                   {product.brand_name}
